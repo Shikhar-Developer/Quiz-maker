@@ -26,7 +26,7 @@ const QuizListing = () => {
     if (error) return <p className="bg-red-100 text-red-700 px-3 py-2 rounded text-sm">{error}</p>;
 
     return (
-        <div>
+        <div className="mt-2 ml-2">
             <h2 className="text-2xl font-bold mb-5">Available Quizzes</h2>
 
             {quizzes.length === 0 ? (
